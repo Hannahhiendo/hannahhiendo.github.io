@@ -181,6 +181,13 @@ nav a.n:hover{color:var(--green)}
   <div class="wrap">
     <h2>Experience</h2>
     <article class="job">
+      <div><p class="when serif">Fall 2026</p><div class="where">Aug to Dec</div></div>
+      <div>
+        <h3>Teaching Assistant, Intro to Computer Systems</h3>
+        <p class="org">Virginia Tech</p>
+      </div>
+    </article>
+    <article class="job">
       <div><p class="when serif">Summer 2026</p><div class="where">May to Aug</div></div>
       <div>
         <h3>Technical Marketing Engineer Intern</h3>
@@ -228,7 +235,7 @@ nav a.n:hover{color:var(--green)}
   <div class="wrap">
     <h2>Research</h2>
     <article class="job">
-      <div><p class="when serif">Spring 2026</p><div class="where">Jan to May · Virginia Tech</div></div>
+      <div><p class="when serif">2025 to 2026</p><div class="where">Fall 2025 to Spring 2026 · Virginia Tech</div></div>
       <div>
         <h3>Undergraduate Researcher: language models and police body camera footage</h3>
         <p class="org">Society, AI, and Language (SAIL) Lab, Department of Computer Science</p>
@@ -359,8 +366,9 @@ const rows=[
   {r:"B.S. Computer Science",o:"Virginia Tech",a:start,b:new Date(2027,4,15),k:"study open"},
   {r:"TME Intern",o:"NVIDIA",a:new Date(2025,4,15),b:new Date(2025,7,15),k:""},
   {r:"Teaching Assistant, DSA",o:"Virginia Tech",a:new Date(2025,7,20),b:new Date(2025,11,15),k:""},
-  {r:"Undergraduate Researcher",o:"SAIL Lab, Virginia Tech",a:new Date(2026,0,10),b:new Date(2026,4,10),k:""},
+  {r:"Undergraduate Researcher",o:"SAIL Lab, Virginia Tech",a:new Date(2025,7,20),b:new Date(2026,4,10),k:""},
   {r:"TME Intern",o:"NVIDIA",a:new Date(2026,4,15),b:new Date(2026,7,15),k:""},
+  {r:"Teaching Assistant, Computer Systems",o:"Virginia Tech",a:new Date(2026,7,20),b:new Date(2026,11,15),k:""},
   {r:"Graduation",o:"May 2027",a:new Date(2027,4,1),b:new Date(2027,4,20),k:"now"}
 ];
 document.getElementById('rows').innerHTML=rows.map(x=>`<div class="row"><p><b>${x.r}</b> ${x.o}</p><div class="track"><div class="seg ${x.k}" style="left:${pct(x.a)}%;width:${Math.max(.8,pct(x.b)-pct(x.a))}%"></div></div></div>`).join('');
